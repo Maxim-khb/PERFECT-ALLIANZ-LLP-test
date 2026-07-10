@@ -1,0 +1,64 @@
+RewriteEngine On
+Options +FollowSymlinks
+RewriteBase /
+
+
+#-- Global SEO optimisation ----------
+RewriteRule ^(.+)\.html$ /cgi-bin/$1.pl [L,NC]
+
+
+#--- Deny ----------------------------
+<Files *.php>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.pm>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.db>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.sql>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.cgi>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.me>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.py>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.cfg>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.log>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.txt>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+<Files *.sql>
+    Order Deny,Allow
+    Deny from all
+</Files>

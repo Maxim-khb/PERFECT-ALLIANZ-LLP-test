@@ -1,0 +1,18 @@
+#--- Files ----------
+*.db
+*.sql
+*.me
+*.cfg
+*.log
+*.txt
+*.tmp
+*.bak
+*.pid
+cgi-bin/_config/config_007.pl
+
+#--- Windows -----------
+Thumbs.db
+Desktop.ini
+
+#--- Far Editor -----
+*.~*
